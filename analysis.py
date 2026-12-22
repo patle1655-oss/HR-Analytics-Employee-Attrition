@@ -1,6 +1,7 @@
 import pandas as pd 
 
-df = pd.read_csv(r"C:\Users\User\Downloads\WA_Fn-UseC_-HR-Employee-Attrition.csv")
+
+df = pd.read_csv("data/WA_Fn-UseC_-HR-Employee-Attrition.csv")
 
 # Step 1: Dataset check
 print(df.head())
@@ -91,7 +92,7 @@ for i, value in enumerate(attrition_count):
     plt.text(i, value + 10, str(value), ha="center")
 
 # Save chart
-plt.savefig("attrition_distribution.png", dpi=300, bbox_inches="tight")
+plt.savefig("charts/attrition_distribution.png", dpi=300, bbox_inches="tight")
 
 # Display chart
 plt.show()
@@ -119,7 +120,7 @@ for i, value in enumerate(department_attrition):
     plt.text(i, value + 3, str(value), ha="center")
 
 # Save chart
-plt.savefig("department_attrition.png", dpi=300, bbox_inches="tight")
+plt.savefig("charts/department_attrition.png", dpi=300, bbox_inches="tight")
 
 # Display chart
 plt.show()
@@ -144,7 +145,7 @@ for i, value in enumerate(age_attrition):
     plt.text(i, value + 3, str(value), ha="center")
 
 # Save chart
-plt.savefig("age_group_attrition.png", dpi=300, bbox_inches="tight")
+plt.savefig("charts/age_group_attrition.png", dpi=300, bbox_inches="tight")
 
 # Display chart
 plt.show()
@@ -172,7 +173,7 @@ for i, value in enumerate(job_role_attrition):
     plt.text(i, value + 2, str(value), ha="center")
 
 # Save chart
-plt.savefig("job_role_attrition.png", dpi=300, bbox_inches="tight")
+plt.savefig("charts/job_role_attrition.png", dpi=300, bbox_inches="tight")
 
 # Display chart
 plt.show()
