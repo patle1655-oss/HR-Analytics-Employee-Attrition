@@ -1,8 +1,7 @@
-
 # HR Analytics – Employee Attrition Analysis
 
 ## Project Overview
-This project analyzes employee data to understand employee attrition patterns and identify factors related to employees leaving the company.
+This project analyzes employee data to understand employee attrition patterns and identify factors related to employees leaving the company. The project includes analysis using Python and an interactive-style dashboard built in Microsoft Excel.
 
 ## Project Objective
 - Analyze overall employee attrition.
@@ -22,9 +21,10 @@ This project analyzes employee data to understand employee attrition patterns an
 - Python
 - Pandas
 - Matplotlib
+- Microsoft Excel
 - VS Code
 
-## Analysis Performed
+## Python Analysis Performed
 1. Data loading and exploration
 2. Missing value analysis
 3. Duplicate record checking
@@ -44,7 +44,7 @@ This project analyzes employee data to understand employee attrition patterns an
 - The 26–35 age group had the highest number of employees leaving (116).
 - Laboratory Technician had the highest number of employees leaving (62).
 
-## Project Visualizations
+## Python Project Visualizations
 
 ### 1. Employee Attrition Distribution
 ![Employee Attrition Distribution](charts/attrition_distribution.png)
@@ -58,8 +58,14 @@ This project analyzes employee data to understand employee attrition patterns an
 ### 4. Job Role-wise Attrition
 ![Job Role-wise Attrition](charts/job_role_attrition.png)
 
+## Excel Dashboard
+An HR Analytics dashboard was also created in Microsoft Excel, featuring key performance indicators (KPIs) and charts for department, gender, age group, job role, and overtime-wise attrition.
+
+- [View / Download Excel Dashboard (PDF)](HR_Analytics_Dashboard_Excel.pdf)
+- [Download Excel Workbook](HR_Analytics_Excel.xlsx)
+
 ## Conclusion
-This analysis provides insights into employee attrition patterns across departments, age groups, gender, and job roles. These findings can help organizations better understand employee turnover.
+This project provides insights into employee attrition patterns across departments, age groups, gender, job roles, and overtime. The Python analysis and Excel dashboard help present the findings in a clear and structured way.
 
 ## Author
 Nikhil Patle
